@@ -1,0 +1,16 @@
+ticket_id,ticket_type,time_to_qa,p50,p90
+#Abc,,,,
+DI-89185,Story,2d 1h 14m,1,0
+DI-86417,Story,2d 6h 31m,1,0
+DI-87513,Story,2d 23h 55m,1,0
+#xyz,,,,
+DI-87910,Story,N/A,N/A,N/A
+DI-88390,Story,N/A,N/A,N/A
+DI-88390,Story,N/A,N/A,N/A
+DI-88632,Sub-task,8d 2h 45m,0,1
+DI-87294,Bug,21h 51m,1,0
+#pqr,,,,
+DI-86746,Story,8d 2h 45m,0,1
+DI-88390,Story,N/A,N/A,N/A
+DI-88733,Story,5d 23h 53m,0,1
+DI-89250,Bug,2h 22m,1,0
